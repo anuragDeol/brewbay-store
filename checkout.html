@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout | BrewBay</title>
+<meta name="description" content="BrewBay: fresh Indian coffee, tea and brewing gear.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<!-- Adobe Client Data Layer: initialised before Launch so no early events are lost -->
+<script>window.adobeDataLayer = window.adobeDataLayer || [];</script>
+<!-- Adobe Experience Platform Tags (Launch) embed: DEVELOPMENT environment -->
+<script src="https://assets.adobedtm.com/e9875dd51dbe/0685698a9dfa/launch-3dea4c676570-development.min.js" async></script>
+</head><body data-page="checkout">
+<header><a class="logo" href="index.html" data-nav="logo">BrewBay</a>
+<nav><a href="shop.html?category=coffee" data-nav="coffee">Coffee</a><a href="shop.html?category=tea" data-nav="tea">Tea</a><a href="shop.html?category=gear" data-nav="gear">Gear</a><a href="shop.html" data-nav="shop all">Shop all</a><a href="cart.html" data-nav="cart">Cart <span class="badge" id="cart-count">0</span></a></nav></header>
+<main><h1>Checkout</h1><div id="view" class="co"><form id="co-form" name="co"><fieldset><legend>Shipping</legend>
+<input name="fullname" required placeholder="Full name" autocomplete="name"><input name="email" type="email" required placeholder="Email" autocomplete="email">
+<input name="address" required placeholder="Address"><input name="city" required placeholder="City"><input name="pin" required pattern="[0-9]{6}" placeholder="PIN code (6 digits)"></fieldset>
+<fieldset><legend>Payment (demo, nothing is charged)</legend><label><input type="radio" name="pay" value="upi" checked> UPI</label><label><input type="radio" name="pay" value="card"> Card</label><label><input type="radio" name="pay" value="cod"> Cash on delivery</label></fieldset>
+<button class="btn">Place order</button></form><div class="box"><h3>Order total</h3><p class="price big" id="co-total"></p><p class="note">Free shipping on this order.</p></div></div></main>
+<footer><div><b>BrewBay Coffee &amp; Tea Co.</b><br>Indiranagar, Bengaluru · hello@brewbay.example<br><small>Demo store for analytics practice. No real orders or payments.</small></div>
+<form id="newsletter"><label for="nl" class="sr">Email</label><input id="nl" type="email" required placeholder="Your email"><button class="btn">Subscribe</button></form></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/products.js"></script><script src="assets/app.js"></script>
+</body></html>

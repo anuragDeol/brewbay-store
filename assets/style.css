@@ -1,0 +1,56 @@
+/* BrewBay — coffee & tea D2C store */
+:root{--bg:#fbf6ef;--ink:#2a1a12;--muted:#6f5a4d;--brand:#5a2e1a;--accent:#e07a2e;--card:#fff;--line:#eadfd2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--brand)}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.1;margin:.2em 0 .4em}
+header{background:var(--brand);color:#fff;padding:14px max(5vw,16px);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;position:sticky;top:0;z-index:5}
+header .logo{font:700 24px "Fraunces",serif;color:#fff;text-decoration:none;margin-right:auto}
+header nav{display:flex;gap:18px;flex-wrap:wrap}
+header nav a{color:#fff;text-decoration:none;opacity:.9}
+header nav a:hover{opacity:1;text-decoration:underline}
+.badge{background:var(--accent);border-radius:99px;padding:0 8px;font-size:13px;margin-left:4px}
+main{max-width:1180px;margin:0 auto;padding:28px max(4vw,16px) 56px}
+.hero{background:linear-gradient(120deg,#5a2e1a,#8a4b26);color:#fff;border-radius:18px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;margin-bottom:36px}
+.hero h1{font-size:clamp(32px,5vw,52px);text-wrap:balance}
+.hero p{font-size:17px;max-width:46ch;opacity:.92}
+.hero svg{width:100%;max-height:260px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column}
+.card a{text-decoration:none;color:inherit}
+.card h3{font-size:19px;margin:10px 0 2px}
+.cat{color:var(--muted);text-transform:capitalize;margin:0 0 8px;font-size:14px}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:auto}
+.price{font-weight:700;white-space:nowrap}.price.big{font-size:26px}
+.art{background:var(--c);border-radius:10px;aspect-ratio:4/3;display:grid;place-items:center}
+.art svg{width:45%}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:12px 20px;font:600 16px inherit;font-family:inherit;cursor:pointer;text-decoration:none;display:inline-block;min-height:44px}
+.btn:hover{filter:brightness(1.07)}.btn.small{padding:8px 14px;font-size:14px;min-height:38px}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f2b37a;outline-offset:2px}
+.link{background:none;border:0;color:var(--brand);text-decoration:underline;cursor:pointer;font:inherit;min-height:44px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px;align-items:center}
+.filters a{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:#fff;text-decoration:none}
+.filters a.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filters form{margin-left:auto;display:flex;gap:8px}
+input,select{font:16px inherit;font-family:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;min-height:44px;color:var(--ink)}
+.pdp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+.pdp h1{font-size:clamp(30px,4vw,44px)}
+.pdp label{display:block;margin:14px 0 6px;font-weight:600}
+.pdp .row{justify-content:flex-start}
+.note{color:var(--muted);font-size:14px;margin-top:16px}
+table.cart{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+.cart th,.cart td{padding:12px;border-bottom:1px solid var(--line);text-align:left}
+.cart td:nth-child(2),.cart td:nth-child(4){white-space:nowrap}
+.sum{display:flex;justify-content:flex-end;gap:20px;align-items:center;margin-top:18px;font-size:18px;flex-wrap:wrap}
+.co{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px}
+.co form{display:grid;gap:12px}
+.co fieldset{border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;height:max-content}
+.empty{padding:40px 0;font-size:18px}
+footer{background:#2a1a12;color:#e8d9cc;padding:36px max(5vw,16px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer a{color:#f2b37a}footer form{display:flex;gap:8px;flex-wrap:wrap}
+#toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;transition:transform .25s}
+#toast.show{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+@media(max-width:700px){.hero,.pdp,.co{grid-template-columns:1fr}.filters form{margin-left:0;width:100%}.filters input{flex:1}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
