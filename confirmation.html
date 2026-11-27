@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Order confirmed | BrewBay</title>
-<meta name="description" content="BrewBay: fresh Indian coffee, tea and brewing gear.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<meta name="description" content="BrewBay: single-estate Indian coffee, loose-leaf tea and brewing gear, roasted weekly in Bengaluru.">
+<meta name="theme-color" content="#f6efe4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <!-- Adobe Client Data Layer: initialised before Launch so no early events are lost -->
 <script>window.adobeDataLayer = window.adobeDataLayer || [];</script>
 <!-- Adobe Experience Platform Tags (Launch) embed: DEVELOPMENT environment -->
 <script src="https://assets.adobedtm.com/e9875dd51dbe/0685698a9dfa/launch-3dea4c676570-development.min.js" async></script>
 </head><body data-page="confirmation">
-<header><a class="logo" href="index.html" data-nav="logo">BrewBay</a>
-<nav><a href="shop.html?category=coffee" data-nav="coffee">Coffee</a><a href="shop.html?category=tea" data-nav="tea">Tea</a><a href="shop.html?category=gear" data-nav="gear">Gear</a><a href="shop.html" data-nav="shop all">Shop all</a><a href="cart.html" data-nav="cart">Cart <span class="badge" id="cart-count">0</span></a></nav></header>
-<main><div id="view"></div></main>
-<footer><div><b>BrewBay Coffee &amp; Tea Co.</b><br>Indiranagar, Bengaluru · hello@brewbay.example<br><small>Demo store for analytics practice. No real orders or payments.</small></div>
-<form id="newsletter"><label for="nl" class="sr">Email</label><input id="nl" type="email" required placeholder="Your email"><button class="btn">Subscribe</button></form></footer>
+<header><div class="bar-in"><a class="logo" href="index.html" data-nav="logo">BrewBay</a>
+<nav aria-label="Main"><a href="shop.html?category=coffee" data-nav="coffee">Coffee</a><a href="shop.html?category=tea" data-nav="tea">Tea</a><a href="shop.html?category=gear" data-nav="gear">Gear</a><a class="cart-link" href="cart.html" data-nav="cart">Cart <span class="badge" id="cart-count" hidden>0</span></a></nav></div></header>
+<main><div id="steps"></div><div id="view"></div></main>
+<footer><div class="foot"><div><a class="logo" href="index.html" data-nav="footer logo">BrewBay</a><p>Coffee and tea from Indian estates, roasted and packed in Indiranagar, Bengaluru.</p><p>Write to us at hello@brewbay.example</p><small>Demo store for analytics practice. No real orders or payments.</small></div>
+<form id="newsletter"><label for="nl">Hear about new roasts first</label><input id="nl" type="email" required placeholder="Your email" autocomplete="email"><button class="btn">Subscribe</button></form></div></footer>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="assets/products.js"></script><script src="assets/app.js"></script>
 </body></html>

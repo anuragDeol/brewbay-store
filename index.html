@@ -1,21 +1,27 @@
 <!DOCTYPE html>
 <html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BrewBay | Coffee & Tea</title>
-<meta name="description" content="BrewBay: fresh Indian coffee, tea and brewing gear.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<meta name="description" content="BrewBay: single-estate Indian coffee, loose-leaf tea and brewing gear, roasted weekly in Bengaluru.">
+<meta name="theme-color" content="#f6efe4">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <!-- Adobe Client Data Layer: initialised before Launch so no early events are lost -->
 <script>window.adobeDataLayer = window.adobeDataLayer || [];</script>
 <!-- Adobe Experience Platform Tags (Launch) embed: DEVELOPMENT environment -->
 <script src="https://assets.adobedtm.com/e9875dd51dbe/0685698a9dfa/launch-3dea4c676570-development.min.js" async></script>
 </head><body data-page="home">
-<header><a class="logo" href="index.html" data-nav="logo">BrewBay</a>
-<nav><a href="shop.html?category=coffee" data-nav="coffee">Coffee</a><a href="shop.html?category=tea" data-nav="tea">Tea</a><a href="shop.html?category=gear" data-nav="gear">Gear</a><a href="shop.html" data-nav="shop all">Shop all</a><a href="cart.html" data-nav="cart">Cart <span class="badge" id="cart-count">0</span></a></nav></header>
-<main><section class="hero"><div><h1>Fresh from Indian estates to your cup</h1><p>Single-estate coffee, loose-leaf tea and the gear to brew them. Roasted weekly, shipped across India.</p><a class="btn" href="shop.html" data-nav="hero shop now">Shop now</a></div>
-<svg viewBox="0 0 300 220" aria-hidden="true"><ellipse cx="150" cy="200" rx="110" ry="12" fill="rgba(0,0,0,.25)"/><path d="M70 80h150l-14 110H84z" fill="#f6e6d3"/><path d="M220 100h20a26 26 0 0 1 0 52h-26" stroke="#f6e6d3" stroke-width="12" fill="none"/><ellipse cx="145" cy="82" rx="75" ry="12" fill="#3d2416"/><path d="M120 60c-10-16 10-24 0-42M150 60c-10-16 10-24 0-42M180 60c-10-16 10-24 0-42" stroke="#f2b37a" stroke-width="5" fill="none" stroke-linecap="round"/></svg></section>
-<h2>Bestsellers</h2><div class="grid" id="view"></div></main>
-<footer><div><b>BrewBay Coffee &amp; Tea Co.</b><br>Indiranagar, Bengaluru · hello@brewbay.example<br><small>Demo store for analytics practice. No real orders or payments.</small></div>
-<form id="newsletter"><label for="nl" class="sr">Email</label><input id="nl" type="email" required placeholder="Your email"><button class="btn">Subscribe</button></form></footer>
+<header><div class="bar-in"><a class="logo" href="index.html" data-nav="logo">BrewBay</a>
+<nav aria-label="Main"><a href="shop.html?category=coffee" data-nav="coffee">Coffee</a><a href="shop.html?category=tea" data-nav="tea">Tea</a><a href="shop.html?category=gear" data-nav="gear">Gear</a><a class="cart-link" href="cart.html" data-nav="cart">Cart <span class="badge" id="cart-count" hidden>0</span></a></nav></div></header>
+<main><section class="hero"><div class="copy"><h1>Coffee and tea from Indian estates, roasted every Monday.</h1><p>We buy from small farms in Karnataka, Kerala, Assam and the Nilgiris, then roast in small batches and ship within three days.</p>
+<div class="ctas"><a class="btn" href="shop.html?category=coffee" data-nav="hero shop coffee">Shop coffee</a><a class="btn line" href="shop.html?category=tea" data-nav="hero shop tea">Shop tea</a></div></div>
+<div class="shelf" id="hero-shelf"></div></section>
+<ul class="promises"><li><b>Roasted weekly</b><span>Every bag is dated. Nothing sits in a warehouse.</span></li><li><b>Free shipping over ₹999</b><span>Delivered in 3 to 5 days across India.</span></li><li><b>Pay your way</b><span>UPI, card or cash on delivery.</span></li></ul>
+<div class="head"><h2>Most loved this month</h2><a href="shop.html" data-nav="see all products">See all products</a></div>
+<div class="grid" id="view"></div>
+<div class="cats"><a href="shop.html?category=coffee" data-nav="category coffee"><h3>Coffee</h3><p>Single-estate beans and our South Indian filter blend.</p></a><a href="shop.html?category=tea" data-nav="category tea"><h3>Tea</h3><p>First flush Darjeeling, Assam chai and Nilgiri green.</p></a><a href="shop.html?category=gear" data-nav="category gear"><h3>Brewing gear</h3><p>Steel filters, pour-over kits and clay kulhads.</p></a></div></main>
+<footer><div class="foot"><div><a class="logo" href="index.html" data-nav="footer logo">BrewBay</a><p>Coffee and tea from Indian estates, roasted and packed in Indiranagar, Bengaluru.</p><p>Write to us at hello@brewbay.example</p><small>Demo store for analytics practice. No real orders or payments.</small></div>
+<form id="newsletter"><label for="nl">Hear about new roasts first</label><input id="nl" type="email" required placeholder="Your email" autocomplete="email"><button class="btn">Subscribe</button></form></div></footer>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="assets/products.js"></script><script src="assets/app.js"></script>
 </body></html>
