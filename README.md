@@ -1,6 +1,6 @@
 # BrewBay — demo coffee & tea store
 
-Live URL: https://anuragdeol.github.io/brewbay-store/cart.html
+Live URL: https://anuragdeol.github.io/brewbay-store
 
 A static e-commerce site for practising an Adobe Analytics implementation.
 Launch (dev) embed is in the `<head>` of every page. `window.adobeDataLayer` is set up before Launch, so add the **Adobe Client Data Layer** extension in your Tags property.
